@@ -1,0 +1,19 @@
+# Data brute — fichiers Parquet lourds (auto-générés au premier run)
+data/raw/
+
+# Figures (optionnel — les garder ou pas, c'est toi qui choisis)
+# data/processed/*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Environnements
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
