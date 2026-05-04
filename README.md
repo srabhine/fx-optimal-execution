@@ -175,7 +175,7 @@ For **directional unwinds or stop-losses** (high urgency, λ ≈ 1×10⁻³): AC
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/fx-optimal-execution.git
+git clone https://github.com/srabhine/fx-optimal-execution.git
 cd fx-optimal-execution
 
 # 2. Install dependencies
