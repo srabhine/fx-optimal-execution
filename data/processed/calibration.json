@@ -1,0 +1,36 @@
+{
+  "calibration": {
+    "sample": [
+      "2023-01-02",
+      "2023-02-28"
+    ],
+    "sigma": 2.1453792672245906e-05,
+    "sigma_5min": 2.1002184883246818e-05,
+    "mean_spread": 6.352029790205406e-05,
+    "mean_mid": 1.0744958065964025
+  },
+  "annualised_vol": 0.09316579538600833,
+  "median_spread_bps": 0.4664875354641883,
+  "mean_spread_bps": 0.591506324098036,
+  "tick_rule_check": {
+    "quoted size x sign(dp)": {
+      "slope": 2.6283563953243085e-12,
+      "r_squared": 0.38834707670178287
+    },
+    "SHUFFLED size x sign(dp)": {
+      "slope": 2.6224171024830657e-12,
+      "r_squared": 0.3871694905511825
+    },
+    "sign(dp) alone, no size": {
+      "slope": 9.687908962725762e-06,
+      "r_squared": 0.5216580641033011
+    }
+  },
+  "imbalance": {
+    "horizon_ticks": 200,
+    "pearson_r": 0.003589525926836533,
+    "r_squared": 1.2884696379431671e-05
+  },
+  "n_ticks": 15206817,
+  "n_ticks_in_sample": 5656803
+}

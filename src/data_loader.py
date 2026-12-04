@@ -8,8 +8,10 @@ binary). Each 20-byte record encodes:
     - timestamp  : uint32  — milliseconds from the top of the hour
     - ask_raw    : uint32  — ask price as integer (multiply by point_value)
     - bid_raw    : uint32  — bid price as integer
-    - ask_volume : float32 — ask-side volume (in millions)
-    - bid_volume : float32 — bid-side volume
+    - ask_volume : float32 — quoted size on the ask, in millions
+    - bid_volume : float32 — quoted size on the bid, in millions
+
+These are top-of-book QUOTES: the feed contains no trades and no traded volume.
 
 Usage
 -----

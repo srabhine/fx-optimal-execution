@@ -1,0 +1,411 @@
+{
+  "robustness": [
+    {
+      "start offset (min)": 0,
+      "windows": 3937,
+      "TWAP std (bps)": 4.35,
+      "kT=2 std cut (%)": 14.85,
+      "utility saving 100M (%)": 4.93,
+      "CI low": 3.24,
+      "CI high": 6.47
+    },
+    {
+      "start offset (min)": 7,
+      "windows": 3913,
+      "TWAP std (bps)": 3.57,
+      "kT=2 std cut (%)": 19.86,
+      "utility saving 100M (%)": 3.87,
+      "CI low": 2.14,
+      "CI high": 5.63
+    },
+    {
+      "start offset (min)": 15,
+      "windows": 3914,
+      "TWAP std (bps)": 3.8,
+      "kT=2 std cut (%)": 19.74,
+      "utility saving 100M (%)": 5.47,
+      "CI low": 3.65,
+      "CI high": 7.17
+    },
+    {
+      "start offset (min)": 22,
+      "windows": 3917,
+      "TWAP std (bps)": 3.9,
+      "kT=2 std cut (%)": 20.39,
+      "utility saving 100M (%)": 6.55,
+      "CI low": 4.24,
+      "CI high": 8.71
+    }
+  ],
+  "n_windows": 3937,
+  "n_days": 105,
+  "adv_assumption_eur": 100000000000.0,
+  "tables": {
+    "1M": [
+      {
+        "kT": 0.0,
+        "spread (bps)": 0.1626910199,
+        "impact, assumed (bps)": 0.0281565809,
+        "cost (bps)": 0.1908476009,
+        "std predicted (bps)": 4.7683017607,
+        "std realised (bps)": 4.3482638309,
+        "std cut vs TWAP (%)": null,
+        "utility saving, model (%)": null,
+        "utility saving, realised (%)": null,
+        "95% CI": null
+      },
+      {
+        "kT": 0.5,
+        "spread (bps)": 0.162799628,
+        "impact, assumed (bps)": 0.0281938013,
+        "cost (bps)": 0.1909934293,
+        "std predicted (bps)": 4.6870068674,
+        "std realised (bps)": 4.2917542671,
+        "std cut vs TWAP (%)": 1.2995891234,
+        "utility saving, model (%)": 0.0117833094,
+        "utility saving, realised (%)": -0.0504057421,
+        "95% CI": "[-0.1, -0.0]"
+      },
+      {
+        "kT": 1.0,
+        "spread (bps)": 0.1631017682,
+        "impact, assumed (bps)": 0.0286775323,
+        "cost (bps)": 0.1917793005,
+        "std predicted (bps)": 4.4669123355,
+        "std realised (bps)": 4.1390524814,
+        "std cut vs TWAP (%)": 4.8113766251,
+        "utility saving, model (%)": 0.1727399361,
+        "utility saving, realised (%)": -0.1129079066,
+        "95% CI": "[-0.2, -0.1]"
+      },
+      {
+        "kT": 2.0,
+        "spread (bps)": 0.1640529341,
+        "impact, assumed (bps)": 0.0334735,
+        "cost (bps)": 0.1975264341,
+        "std predicted (bps)": 3.8357455868,
+        "std realised (bps)": 3.7026605113,
+        "std cut vs TWAP (%)": 14.8473815011,
+        "utility saving, model (%)": 2.0369130037,
+        "utility saving, realised (%)": 0.727908836,
+        "95% CI": "[0.2, 1.2]"
+      },
+      {
+        "kT": 3.0,
+        "spread (bps)": 0.1651255751,
+        "impact, assumed (bps)": 0.0436568703,
+        "cost (bps)": 0.2087824454,
+        "std predicted (bps)": 3.241247468,
+        "std realised (bps)": 3.2897903303,
+        "std cut vs TWAP (%)": 24.3424396917,
+        "utility saving, model (%)": 6.8961897513,
+        "utility saving, realised (%)": 4.2828743792,
+        "95% CI": "[2.8, 5.6]"
+      },
+      {
+        "kT": 5.0,
+        "spread (bps)": 0.1670381536,
+        "impact, assumed (bps)": 0.0702555522,
+        "cost (bps)": 0.2372937058,
+        "std predicted (bps)": 2.4577035961,
+        "std realised (bps)": 2.7217995721,
+        "std cut vs TWAP (%)": 37.404911986,
+        "utility saving, model (%)": 22.3871680573,
+        "utility saving, realised (%)": 17.999115287,
+        "95% CI": "[14.8, 20.8]"
+      }
+    ],
+    "100M": [
+      {
+        "kT": 0.0,
+        "spread (bps)": 0.1626910199,
+        "impact, assumed (bps)": 2.8156580929,
+        "cost (bps)": 2.9783491129,
+        "std predicted (bps)": 4.7683017607,
+        "std realised (bps)": 4.3482638309,
+        "std cut vs TWAP (%)": null,
+        "utility saving, model (%)": null,
+        "utility saving, realised (%)": null,
+        "95% CI": null
+      },
+      {
+        "kT": 0.5,
+        "spread (bps)": 0.162799628,
+        "impact, assumed (bps)": 2.8193801311,
+        "cost (bps)": 2.9821797591,
+        "std predicted (bps)": 4.6870068674,
+        "std realised (bps)": 4.2917542671,
+        "std cut vs TWAP (%)": 1.2995891234,
+        "utility saving, model (%)": 0.1143811227,
+        "utility saving, realised (%)": 0.0325707573,
+        "95% CI": "[0.0, 0.1]"
+      },
+      {
+        "kT": 1.0,
+        "spread (bps)": 0.1631017682,
+        "impact, assumed (bps)": 2.8677532312,
+        "cost (bps)": 3.0308549994,
+        "std predicted (bps)": 4.4669123355,
+        "std realised (bps)": 4.1390524814,
+        "std cut vs TWAP (%)": 4.8113766251,
+        "utility saving, model (%)": 1.4254303189,
+        "utility saving, realised (%)": 0.4883459439,
+        "95% CI": "[0.2, 0.7]"
+      },
+      {
+        "kT": 2.0,
+        "spread (bps)": 0.1640529341,
+        "impact, assumed (bps)": 3.3473499955,
+        "cost (bps)": 3.5114029296,
+        "std predicted (bps)": 3.8357455868,
+        "std realised (bps)": 3.7026605113,
+        "std cut vs TWAP (%)": 14.8473815011,
+        "utility saving, model (%)": 10.8888337945,
+        "utility saving, realised (%)": 4.9264570041,
+        "95% CI": "[3.2, 6.5]"
+      },
+      {
+        "kT": 3.0,
+        "spread (bps)": 0.1651255751,
+        "impact, assumed (bps)": 4.3656870284,
+        "cost (bps)": 4.5308126035,
+        "std predicted (bps)": 3.241247468,
+        "std realised (bps)": 3.2897903303,
+        "std cut vs TWAP (%)": 24.3424396917,
+        "utility saving, model (%)": 24.8590164061,
+        "utility saving, realised (%)": 13.797655634,
+        "95% CI": "[10.6, 16.6]"
+      },
+      {
+        "kT": 5.0,
+        "spread (bps)": 0.1670381536,
+        "impact, assumed (bps)": 7.0255552196,
+        "cost (bps)": 7.1925933732,
+        "std predicted (bps)": 2.4577035961,
+        "std realised (bps)": 2.7217995721,
+        "std cut vs TWAP (%)": 37.404911986,
+        "utility saving, model (%)": 47.9127866054,
+        "utility saving, realised (%)": 33.2009774518,
+        "95% CI": "[29.0, 36.8]"
+      }
+    ]
+  },
+  "bootstrap": {
+    "1M": {
+      "0.5": {
+        "std_reduction_pct": 1.2995891234248158,
+        "std_reduction_ci": [
+          1.1914288987749633,
+          1.413136460551482
+        ],
+        "utility_saving_pct": -0.05040574210615212,
+        "utility_saving_ci": [
+          -0.06444184304795042,
+          -0.03758236693979178
+        ],
+        "n_days": 105
+      },
+      "1": {
+        "std_reduction_pct": 4.8113766251250745,
+        "std_reduction_ci": [
+          4.408410151568677,
+          5.234051094085982
+        ],
+        "utility_saving_pct": -0.11290790656581784,
+        "utility_saving_ci": [
+          -0.18167663729077077,
+          -0.050322580193710165
+        ],
+        "n_days": 105
+      },
+      "2": {
+        "std_reduction_pct": 14.847381501084056,
+        "std_reduction_ci": [
+          13.603027070895696,
+          16.150643494868504
+        ],
+        "utility_saving_pct": 0.7279088360143016,
+        "utility_saving_ci": [
+          0.19892151354557325,
+          1.2205271157707838
+        ],
+        "n_days": 105
+      },
+      "3": {
+        "std_reduction_pct": 24.34243969167825,
+        "std_reduction_ci": [
+          22.32815848820782,
+          26.406334481087843
+        ],
+        "utility_saving_pct": 4.282874379226231,
+        "utility_saving_ci": [
+          2.836208583615152,
+          5.640632824042642
+        ],
+        "n_days": 105
+      },
+      "5": {
+        "std_reduction_pct": 37.40491198595923,
+        "std_reduction_ci": [
+          34.53029855138827,
+          40.26108944669933
+        ],
+        "utility_saving_pct": 17.999115286995217,
+        "utility_saving_ci": [
+          14.815194337169746,
+          20.838580177645074
+        ],
+        "n_days": 105
+      }
+    },
+    "100M": {
+      "0.5": {
+        "std_reduction_pct": 1.299589123424838,
+        "std_reduction_ci": [
+          1.1914288987749524,
+          1.4131364605515042
+        ],
+        "utility_saving_pct": 0.03257075734679482,
+        "utility_saving_ci": [
+          0.011797535832163975,
+          0.05346508778842458
+        ],
+        "n_days": 105
+      },
+      "1": {
+        "std_reduction_pct": 4.8113766251250745,
+        "std_reduction_ci": [
+          4.408410151568677,
+          5.23405109408596
+        ],
+        "utility_saving_pct": 0.48834594394431274,
+        "utility_saving_ci": [
+          0.2356951640758273,
+          0.7367785971628531
+        ],
+        "n_days": 105
+      },
+      "2": {
+        "std_reduction_pct": 14.847381501084056,
+        "std_reduction_ci": [
+          13.603027070895708,
+          16.150643494868515
+        ],
+        "utility_saving_pct": 4.926457004097928,
+        "utility_saving_ci": [
+          3.2413841630722016,
+          6.4698128835324615
+        ],
+        "n_days": 105
+      },
+      "3": {
+        "std_reduction_pct": 24.34243969167825,
+        "std_reduction_ci": [
+          22.32815848820782,
+          26.406334481087843
+        ],
+        "utility_saving_pct": 13.797655633956952,
+        "utility_saving_ci": [
+          10.630501725144274,
+          16.600753638477997
+        ],
+        "n_days": 105
+      },
+      "5": {
+        "std_reduction_pct": 37.40491198595923,
+        "std_reduction_ci": [
+          34.53029855138829,
+          40.261089446699316
+        ],
+        "utility_saving_pct": 33.20097745175205,
+        "utility_saving_ci": [
+          29.01479442874651,
+          36.8039025457472
+        ],
+        "n_days": 105
+      }
+    }
+  },
+  "regimes": [
+    {
+      "group": "session",
+      "name": "Tokyo",
+      "windows": 1217,
+      "TWAP spread (bps)": 0.16,
+      "TWAP std (bps)": 2.62,
+      "kT=2 spread (bps)": 0.16,
+      "kT=2 std (bps)": 2.18,
+      "std cut (%)": 16.98
+    },
+    {
+      "group": "session",
+      "name": "London",
+      "windows": 878,
+      "TWAP spread (bps)": 0.15,
+      "TWAP std (bps)": 4.63,
+      "kT=2 spread (bps)": 0.15,
+      "kT=2 std (bps)": 3.8,
+      "std cut (%)": 17.84
+    },
+    {
+      "group": "session",
+      "name": "Overlap",
+      "windows": 699,
+      "TWAP spread (bps)": 0.14,
+      "TWAP std (bps)": 7.11,
+      "kT=2 spread (bps)": 0.14,
+      "kT=2 std (bps)": 6.17,
+      "std cut (%)": 13.14
+    },
+    {
+      "group": "session",
+      "name": "NewYork",
+      "windows": 839,
+      "TWAP spread (bps)": 0.16,
+      "TWAP std (bps)": 3.57,
+      "kT=2 spread (bps)": 0.16,
+      "kT=2 std (bps)": 3.08,
+      "std cut (%)": 13.95
+    },
+    {
+      "group": "session",
+      "name": "Off-Hours",
+      "windows": 304,
+      "TWAP spread (bps)": 0.28,
+      "TWAP std (bps)": 2.06,
+      "kT=2 spread (bps)": 0.3,
+      "kT=2 std (bps)": 1.77,
+      "std cut (%)": 13.98
+    },
+    {
+      "group": "prior vol",
+      "name": "low",
+      "windows": 1803,
+      "TWAP spread (bps)": 0.16,
+      "TWAP std (bps)": 2.4,
+      "kT=2 spread (bps)": 0.16,
+      "kT=2 std (bps)": 1.99,
+      "std cut (%)": 17.22
+    },
+    {
+      "group": "prior vol",
+      "name": "medium",
+      "windows": 1158,
+      "TWAP spread (bps)": 0.15,
+      "TWAP std (bps)": 5.27,
+      "kT=2 spread (bps)": 0.16,
+      "kT=2 std (bps)": 4.59,
+      "std cut (%)": 12.99
+    },
+    {
+      "group": "prior vol",
+      "name": "high",
+      "windows": 831,
+      "TWAP spread (bps)": 0.16,
+      "TWAP std (bps)": 6.12,
+      "kT=2 spread (bps)": 0.16,
+      "kT=2 std (bps)": 5.14,
+      "std cut (%)": 16.08
+    }
+  ]
+}
